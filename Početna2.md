@@ -1,3 +1,0 @@
-Pozdrav! Ovaj projekt je osmišljen kao "obavijesna" ploča za PMF, gdje profesori brzo mogu informirati studente ukoliko dođe do nepredvidivih situacija (primjerice, nema nastave ili će se nastava održavati u drugoj učionici). Obavijesna ploča će biti organizirana kao skup chat kanala kategoriziranih po studijskoj grupi (smjer i godina studija), na koje će se studenti moći pretplatiti za obavijesti, a svaki chat kanal će u biti predstavljati kolegij kojeg neki profesor vodi. Studenti će se moći pretplatiti na cijelu studijsku grupu ili samo pojedine kolegije.
-
-Na slijedećim stranicama detaljnije će biti opisan princip rada i kod aplikacije.
