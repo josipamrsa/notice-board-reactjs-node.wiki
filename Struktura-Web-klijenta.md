@@ -18,7 +18,7 @@ Za chat funkcionalnost svakog kanala, napravljeni su hookovi koji koriste Socket
 ## Prijava i registracija
 
 Komponenta prijave/registracije pojavljuje se pri novom posjetu aplikaciji i kod odjave korisnika. Ukoliko je korisnik ostao prijavljen u aplikaciji, tada će ga aplikacija odmah odvesti na komponentu nadzorne ploče. To je zato jer, pri prijavi korisnika u aplikaciju, aplikacija sprema objekt novoprijavljenog korisnika i u aplikaciji i u _LocalStorageu_ Web preglednika. Pomoću _LocalStoragea_ (_WebStoragea_) aplikacije unutar Web preglednika mogu spremati podatke lokalno, što je korisno, primjerice, ukoliko korisnik nakratko izađe iz aplikacije, a ne želi da ga se automatski odjavi.
-Stoga, aplikacija provjerava postoji li objekt prijavljenog korisnika u _LocalStorageu_ ili je li objekt u aplikaciji neprazan, pa na temelju toga korisnika koji se vraća odmah uvodi u komponentu nadzorne ploče. Pri svakoj prijavi korisnik dobiva svoj token prema kojem će aplikacija provjeriti i autorizirati akcije korisnika.
+Stoga, aplikacija provjerava postoji li objekt prijavljenog korisnika u _LocalStorageu_ ili je li objekt u aplikaciji neprazan, pa na temelju toga korisnika koji se vraća odmah uvodi u komponentu nadzorne ploče. Pri svakoj prijavi korisnik dobiva svoj **token** prema kojem će aplikacija provjeriti i autorizirati akcije korisnika.
 
 ## Nadzorna ploča
 
@@ -29,7 +29,7 @@ Stoga su pretplatnički kanali zapravo linkovi, na čiji klik se poslužitelju �
 
 ## Chat kanal
 
-Ulaskom u neki od chat kanala, korisnik može pregledavati i slati poruke unutar tog kanala, s tim da se poruke prvo spremaju u bazu podataka, a tek onda šalju ostalim spojenim korisnicima. Pri tome se koristi useChat hook, koji će komunicirati sa samim poslužiteljem, te je mehanizam hooka objašnjen u poglavlju o Socket.IO paketu. Korisnik ovoj komponenti aplikacije ne može pristupiti ukoliko mu je token neispravan, odnosno u tom slučaju ga aplikacija vraća na komponentu prijave/registracije. 
+Ulaskom u neki od chat kanala, korisnik može pregledavati i slati poruke unutar tog kanala, s tim da se poruke prvo spremaju u bazu podataka, a tek onda šalju ostalim spojenim korisnicima. Pri tome se koristi _useChat hook_, koji će komunicirati sa samim poslužiteljem, te je mehanizam _hooka_ objašnjen u poglavlju o _Socket.IO_ paketu. Korisnik ovoj komponenti aplikacije ne može pristupiti ukoliko mu je token neispravan, odnosno u tom slučaju ga aplikacija vraća na komponentu prijave/registracije. 
 Unutar ove komponente nalazi se i pod-komponenta upravljanja tim kanalom, točnije, upravljanjem korisnicima pretplatnicima na kanalu ukoliko je korisnik vlasnik kanala, te pregled informacija o kanalu za sve razine korisnika. 
 
 
