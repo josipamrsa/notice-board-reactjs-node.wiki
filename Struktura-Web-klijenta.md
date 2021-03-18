@@ -5,6 +5,8 @@ Web klijent je aplikacija koja se sastoji od tri glavne komponente (koje se sast
 
 Ove komponente međusobno su povezane korištenjem _ReactRoutera_, paketa (kolekcije) navigacijskih komponenti, koje olakšavaju izradu navigacije između stranica /modula aplikacije. Navigacija između komponenti izvedena je unutar App.js komponente.
 
+![](https://i.imgur.com/bcQnxCN.png)
+
 Za potrebe rada s podacima iz baze podataka, postoje četiri servisa ostvarenih pomoću _Axios_ paketa: 
 * **Servis prijave/registracije u aplikaciju**
 * **Servis nadzorne ploče** - vodi računa o ispravnosti podataka prijavljenog korisnika i dohvaća njegove podatke
