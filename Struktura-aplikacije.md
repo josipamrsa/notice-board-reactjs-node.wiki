@@ -1,4 +1,4 @@
-Aplikacija se sastoji od Web klijenta, koji pomoću REST API servisa komunicira sa Web serverom i bazom podataka. Web klijent implementiran je u ReactJS okviru, dok je Web server implementiran pomoću ExpressJS i Socket.io okvira, u NodeJS okruženju. Baza podataka je MongoDB baza podataka.  
+Aplikacija se sastoji od Web klijenta, koji pomoću REST API servisa komunicira sa Web poslužiteljem i bazom podataka. Web klijent implementiran je u ReactJS okviru, dok je Web poslužitelj implementiran pomoću ExpressJS i Socket.IO okvira, u NodeJS okruženju. Baza podataka je MongoDB baza podataka.  
 
 ![](https://i.imgur.com/t1ybMoc.png)
 
@@ -9,7 +9,7 @@ manje, ponovno iskoristive komponente koje se u aplikaciji mogu kombinirati. Sva
 
 ### Axios
 
-Axios je biblioteka koja olakšava komunikaciju između servera i klijenta, koji se bazira na _Promise_ objektu - definicija _Promise_ objekta je da je to objekt koji predstavlja eventualno uspješno ili neuspješno izvršenje neke asinkrone operacije.
+Axios je biblioteka koja olakšava komunikaciju između poslužitelja i klijenta, koji se bazira na _Promise_ objektu - definicija _Promise_ objekta je da je to objekt koji predstavlja eventualno uspješno ili neuspješno izvršenje neke asinkrone operacije.
 
 
 ## Node.js
@@ -20,7 +20,7 @@ NodeJS je asinkrono i _event-driven_ JavaScript okruženje, koje se kao takvo ko
 
 Express je minimalni i fleksibilni Node.js okvir za razvoj Web aplikacija, s robusnim setom mogućnosti i za Web i za mobilne aplikacije. Pomoću njega je puno jednostavnije napraviti robusni API.
 
-### SocketIO
+### Socket.IO
 
 SocketIO omogućuje dvosmjernu, _event-based_ komunikaciju u stvarnom vremenu.
 
