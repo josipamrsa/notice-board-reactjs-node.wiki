@@ -5,7 +5,7 @@ Pri ovoj komponenti, aplikacija je postavljena tako da se prvo prikazuje modul p
 
 ![](https://i.imgur.com/wYFXlUO.jpg)
 
-Pri registraciji, korisnik mora dati podatke o email adresi, imenu i prezimenu, te registrira li se kao nastavnik ili student te odabrati lozinku. Email adresa mora biti jedinstvena, a lozinka treba biti duljine najmanje šest znakova. Ukoliko je sve u redu, korisnik je spremljen u bazu podataka, te se prebacuje na modul prijave. Kod prijave, korisnik mora pružiti svoju email adresu i lozinku, s kojima se registrirao u bazu podataka.
+Pri registraciji, korisnik mora dati podatke o email adresi, imenu i prezimenu, te registrira li se kao nastavnik ili student te odabrati lozinku. Email adresa mora biti jedinstvena, a lozinka treba biti duljine najmanje šest znakova. Ukoliko je sve u redu, korisnik je spremljen u bazu podataka, te se prebacuje na modul prijave. Kod prijave, korisnik mora pružiti svoju email adresu i lozinku, s kojima se registrirao u bazu podataka. Komponenta registracije, nakon unosa korisnika u bazu podataka, automatski će prebaciti korisnika na komponentu prijave, ali ga neće automatski prijaviti u aplikaciju, stoga se korisnik nakon registracije mora i prijaviti kako bi pristupio sadržajima. 
 
 ![](https://i.imgur.com/n1N4I9H.jpg)
 
